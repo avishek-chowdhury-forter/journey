@@ -606,7 +606,7 @@ function reset(){ idx=-1; closeModal();
   document.getElementById('sb-fill').style.width='0'; document.getElementById('sb-marker').style.left='0';
   document.getElementById('sb-marker').style.borderColor='#fff';
   const chip=document.getElementById('sb-chip'); chip.textContent='Not scored'; chip.style.background='var(--slate)';
-  STAGES.forEach((_,n)=> document.getElementById('node-'+n).className='tl-node');
+  STAGES.forEach((st,n)=> document.getElementById('cell-'+n).className='tl-cell '+st.type);
   document.getElementById('tl-prog').style.width='0'; sync();
 }
 function sync(){
